@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git clone -q --depth 1 https://github.com/OpenMontageInc/OpenMontage.git videos/OpenMontage)",
+      "Bash(make -C videos/OpenMontage setup)"
+    ]
+  }
+}
