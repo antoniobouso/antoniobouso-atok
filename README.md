@@ -13,6 +13,11 @@ npm test             # tests unitarios (precios, mensajes, estados de stock)
 npm run test:e2e     # recorrido completo + accesibilidad (requiere npm start corriendo)
 ```
 
+## Vídeos para redes
+
+Herramientas para que Claude Code cree y edite vídeos (Remotion, HyperFrames, FFmpeg, Claude Shorts):
+ver [`videos/README.md`](videos/README.md).
+
 ## Sitio ya generado (`out/`)
 
 La carpeta `out/` tiene el sitio listo en HTML, CSS y JavaScript: se puede subir tal cual a cualquier hosting

@@ -3,3 +3,10 @@ node_modules
 *.tsbuildinfo
 next-env.d.ts
 test-results
+
+# Vídeos: dependencias y renders (se regeneran con videos/instalar.sh)
+videos/OpenMontage/
+videos/**/out/
+videos/**/renders/
+videos/renders/
+.claude/skills/shorts/remotion/out/
